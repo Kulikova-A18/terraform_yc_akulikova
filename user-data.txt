@@ -1,0 +1,8 @@
+#cloud-config
+users:
+  - name: akulikova
+    groups: sudo
+    shell: /bin/bash
+    sudo: ['ALL=(ALL) NOPASSWD:ALL']
+    ssh-authorized-keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINisdgggEW/eqmLKVSSzOdd8pw23wrfdss3q/cDA/9fuB akulikova@DESKTOP-DG03K22
